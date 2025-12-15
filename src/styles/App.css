@@ -1,1 +1,103 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
 
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+header {
+  background: linear-gradient(90deg, #e91e63, #f44336);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  color: #aaa;
+}
+
+.step span {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ccc;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+
+.step.active span {
+  background: #3f51b5;
+}
+
+.step.active {
+  color: #000;
+}
+
+input {
+  width: 48%;
+  padding: 12px;
+  margin: 10px 1%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="file"] {
+  width: 98%;
+}
+
+button {
+  border: none;
+  border-radius: 5px;
+  padding: 12px 22px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#next, #save_continue {
+  background: #e91e63;
+  color: white;
+}
+
+#add_skill, #add_project, #add_social, #add_education {
+  background: #3f51b5;
+  color: white;
+}
+
+.preview h1 {
+  font-size: 30px;
+}
+
+.preview h2 {
+  margin-top: 25px;
+  border-bottom: 1px solid #ddd;
+}
+
+.final-actions {
+  text-align: center;
+  margin-top: 30px;
+}
